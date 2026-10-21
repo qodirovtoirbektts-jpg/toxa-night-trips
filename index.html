@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Night Trips (Toxa) — Tungi Ekspeditsiyalar, Qutb Yog'dusi & Yulduzli Sayohatlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="night-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <i class="fa-solid fa-moon glow-moon"></i>
+        <span>NIGHT TRIPS<span class="badge-toxa">Toxa</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#expeditions">Ekspeditsiyalar</a>
+        <a href="#planner">Sayohat Kalkulyatori</a>
+        <a href="#aurora">Qutb Yog'dusi</a>
+        <a href="#reviews">Fikrlar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-aurora" id="btnBookNow">Joy Band Qilish</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-night">
+    <div class="cosmic-dust"></div>
+    <div class="container hero-center">
+      <div class="pill-tag"><i class="fa-solid fa-sparkles"></i> Sayyoramizning eng qorong'u va go'zal kechalari</div>
+      <h1 class="hero-glow-title">Quyosh botgach, <br><span class="aurora-text">Haqiqiy Mo'jiza Boshlanadi</span></h1>
+      <p class="hero-subtitle">
+        Tromsyo qutb yog'dusi, Atakama yulduzli osmon observatoriyalari va Puerto-Riko bioluminessent suvlariga unutilmas tungi ekspeditsiyalar.
+      </p>
+
+      <!-- Search / Booking Bar -->
+      <div class="booking-quick-bar">
+        <div class="b-col">
+          <label><i class="fa-solid fa-compass"></i> Manzil</label>
+          <select id="quickDest">
+            <option value="tromso">Tromsø, Norvegiya (Qutb yog'dusi)</option>
+            <option value="atacama">Atakama, Chili (Yulduzlar kuzatuvi)</option>
+            <option value="waitomo">Waitomo, Yangi Zelandiya (Yaltiroq g'orlar)</option>
+            <option value="iceland">Vatnajökull, Islandiya (Muz g'orlari)</option>
+          </select>
+        </div>
+        <div class="b-col">
+          <label><i class="fa-solid fa-calendar"></i> Mavsum</label>
+          <select id="quickSeason">
+            <option>Noyabr — Fevral (Eng faol)</option>
+            <option>Mart — Aprel (Bahor yog'dusi)</option>
+            <option>Sentyabr — Oktyabr (Kuzgi ekvinoks)</option>
+          </select>
+        </div>
+        <div class="b-col">
+          <label><i class="fa-solid fa-user-astronaut"></i> Sayohatchilar</label>
+          <select id="quickTravelers">
+            <option value="1">1 nafar sayohatchi</option>
+            <option value="2" selected>2 nafar (Juftlik)</option>
+            <option value="4">Kichik guruh (4 kishi)</option>
+          </select>
+        </div>
+        <button class="btn btn-aurora" id="btnQuickSearch">Ekspeditsiyani Topish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Night Expeditions -->
+  <section class="section" id="expeditions">
+    <div class="container">
+      <div class="section-heading text-center">
+        <span class="aurora-tag">Eksklyuziv Marshrutlar</span>
+        <h2>Dunyo Bo'ylab Tungi Sarguzashtlar</h2>
+      </div>
+
+      <div class="expeditions-grid">
+        <!-- Card 1 -->
+        <div class="exp-card">
+          <div class="exp-thumb aurora-1">
+            <div class="night-badge"><i class="fa-solid fa-star"></i> 99% Qutb yog'dusi kafolati</div>
+          </div>
+          <div class="exp-details">
+            <div class="exp-loc"><i class="fa-solid fa-location-dot"></i> Tromsø, Norvegiya</div>
+            <h3>Aurora Borealis & Shisha Igloo Glamping</h3>
+            <p>Qorli tog'lar orasida shisha gumbazli issiq iglooda yotib, yashil osmon raqsini kuzating.</p>
+            <div class="exp-footer">
+              <div class="price">
+                <small>Boshlang'ich narx:</small>
+                <strong>$1,850</strong>
+              </div>
+              <button class="btn btn-sm btn-outline" onclick="selectTrip('Tromso Aurora', 1850)">Band qilish</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="exp-card">
+          <div class="exp-thumb aurora-2">
+            <div class="night-badge"><i class="fa-solid fa-telescope"></i> Professional Observatoriya</div>
+          </div>
+          <div class="exp-details">
+            <div class="exp-loc"><i class="fa-solid fa-location-dot"></i> Atakama cho'li, Chili</div>
+            <h3>Chuqur Koinot & Somon Yo'li Astroturi</h3>
+            <p>Dunyodagi eng musaffo qorong'u osmonda kuchli teleskoplar orqali galaktikalarni o'rganish.</p>
+            <div class="exp-footer">
+              <div class="price">
+                <small>Boshlang'ich narx:</small>
+                <strong>$2,100</strong>
+              </div>
+              <button class="btn btn-sm btn-outline" onclick="selectTrip('Atakama Koinot Turi', 2100)">Band qilish</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="exp-card">
+          <div class="exp-thumb aurora-3">
+            <div class="night-badge"><i class="fa-solid fa-water"></i> Suv osti nurlari</div>
+          </div>
+          <div class="exp-details">
+            <div class="exp-loc"><i class="fa-solid fa-location-dot"></i> Vieques, Puerto-Riko</div>
+            <h3>Bioluminessent Ko'rfazda Tungi Kayaking</h3>
+            <p>Har bir eshkak urganingizda dengiz suvi elektr ko'k nur taratuvchi planktonlar bilan porlaydi.</p>
+            <div class="exp-footer">
+              <div class="price">
+                <small>Boshlang'ich narx:</small>
+                <strong>$1,250</strong>
+              </div>
+              <button class="btn btn-sm btn-outline" onclick="selectTrip('Bioluminescent Kayaking', 1250)">Band qilish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Night Trip Calculator -->
+  <section class="section bg-nebula" id="planner">
+    <div class="container">
+      <div class="planner-box">
+        <div class="planner-head text-center">
+          <h2>Tungi Sayohat Xarajatini Hisoblang</h2>
+          <p>O'zingizga mos parametrlar bilan individual tur narxini bir zumda bilib oling.</p>
+        </div>
+
+        <div class="planner-content">
+          <div class="calc-col">
+            <div class="field-item">
+              <label>Sayohat davomiyligi (kechalar):</label>
+              <div class="nights-selector">
+                <button class="btn-night-select active" data-nights="3">3 Kecha</button>
+                <button class="btn-night-select" data-nights="5">5 Kecha</button>
+                <button class="btn-night-select" data-nights="7">7 Kecha</button>
+              </div>
+            </div>
+
+            <div class="field-item">
+              <label>Yashash joyi darajasi:</label>
+              <select id="hotelLevel" class="plan-select">
+                <option value="1" data-cost="0">Standart Tungi Glamping (Kiritilgan)</option>
+                <option value="1.4" data-cost="400">Premium Shisha Igloo Suite (+$400)</option>
+                <option value="1.8" data-cost="900">VIP Observatoriya Penthouse (+$900)</option>
+              </select>
+            </div>
+
+            <div class="field-item">
+              <label>Qo'shimcha maxsus xizmatlar:</label>
+              <div class="check-options">
+                <label><input type="checkbox" id="chkPhoto" checked> Professional astrofotograf hamrohligi (+$250)</label>
+                <label><input type="checkbox" id="chkGear" checked> Termo kiyim va qutb anjomlari lizingi (+$120)</label>
+                <label><input type="checkbox" id="chkHeli"> Vertolyotda tungi muzlik parvozi (+$600)</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-col">
+            <div class="summary-card">
+              <h3>Sayohat Xulosasi</h3>
+              <div class="sum-row">
+                <span>Belgilangan muddat:</span>
+                <strong id="sumNights">3 Kecha</strong>
+              </div>
+              <div class="sum-row">
+                <span>Yashash turi:</span>
+                <strong id="sumHotel">Standart Glamping</strong>
+              </div>
+              <div class="sum-row">
+                <span>Qo'shimchalar:</span>
+                <strong id="sumAddons">$370</strong>
+              </div>
+              <div class="sum-divider"></div>
+              <div class="total-price-box">
+                <small>Umumiy hisoblangan qiymat:</small>
+                <h2 id="totalTripCost">$1,850</h2>
+              </div>
+              <button class="btn btn-aurora btn-block" id="btnConfirmBooking">Ekspeditsiyani Tasdiqlash</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="night-footer">
+    <div class="container footer-grid">
+      <div class="f-col">
+        <h3>NIGHT TRIPS <span class="badge-toxa">Toxa</span></h3>
+        <p>Qorong'u osmon va koinotning betakror manzaralari bo'ylab professional ekspeditsiyalar.</p>
+        <p class="copyright">© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</p>
+      </div>
+      <div class="f-col">
+        <h4>Ekspeditsiyalar</h4>
+        <a href="#expeditions">Aurora Borealis</a>
+        <a href="#expeditions">Atakama Astrotur</a>
+        <a href="#expeditions">Waitomo Glowworms</a>
+      </div>
+      <div class="f-col">
+        <h4>Xavfsizlik</h4>
+        <a href="#">Arktika litsenziyasi</a>
+        <a href="#">Tungi sug'urta</a>
+        <a href="#">Astrofizik gidlar</a>
+      </div>
+      <div class="f-col">
+        <h4>Aloqa</h4>
+        <p><i class="fa-solid fa-envelope"></i> nights@toxa-trips.uz</p>
+        <p><i class="fa-solid fa-phone"></i> +998 71 200 44 99</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-aurora" id="auroraToast">Band qilindi</div>
+
+  <script src="app.js"></script>
+</body>
+</html>

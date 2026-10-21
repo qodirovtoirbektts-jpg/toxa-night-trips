@@ -1,0 +1,470 @@
+/* Night Trips Theme */
+:root {
+  --bg-space: #060814;
+  --bg-card: rgba(16, 22, 46, 0.7);
+  --aurora-green: #00f5d4;
+  --aurora-purple: #7928ca;
+  --aurora-cyan: #00bbf9;
+  --text-white: #ffffff;
+  --text-muted: #94a3b8;
+  --font-main: 'Outfit', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-space);
+  color: var(--text-white);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.night-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(6, 8, 20, 0.88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0, 245, 212, 0.15);
+  padding: 18px 0;
+}
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.glow-moon {
+  color: var(--aurora-green);
+  text-shadow: 0 0 15px var(--aurora-green);
+}
+.badge-toxa {
+  font-size: 0.7rem;
+  background: var(--aurora-purple);
+  padding: 2px 7px;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+.nav-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+.nav-links a:hover {
+  color: var(--aurora-green);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  border: none;
+  font-family: var(--font-main);
+}
+.btn-aurora {
+  background: linear-gradient(135deg, var(--aurora-green), #00bbf9);
+  color: #060814;
+  font-weight: 700;
+  box-shadow: 0 4px 20px rgba(0, 245, 212, 0.35);
+}
+.btn-aurora:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 245, 212, 0.6);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--aurora-green);
+  border: 1px solid var(--aurora-green);
+}
+.btn-outline:hover {
+  background: var(--aurora-green);
+  color: #060814;
+}
+.btn-sm {
+  padding: 8px 18px;
+  font-size: 0.85rem;
+}
+.btn-block { width: 100%; justify-content: center; }
+
+/* Hero */
+.hero-night {
+  padding: 110px 0 90px;
+  text-align: center;
+  position: relative;
+  background: radial-gradient(ellipse at top, #19133b 0%, #060814 70%);
+}
+.pill-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: rgba(121, 40, 202, 0.2);
+  border: 1px solid rgba(121, 40, 202, 0.5);
+  color: #d8b4fe;
+  font-size: 0.85rem;
+  margin-bottom: 24px;
+}
+.hero-glow-title {
+  font-family: var(--font-heading);
+  font-size: 3.8rem;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+.aurora-text {
+  background: linear-gradient(135deg, #00f5d4, #00bbf9, #7928ca);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-subtitle {
+  max-width: 660px;
+  margin: 0 auto 40px;
+  font-size: 1.15rem;
+  color: var(--text-muted);
+}
+
+/* Quick Search Bar */
+.booking-quick-bar {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr auto;
+  gap: 16px;
+  background: rgba(22, 30, 62, 0.85);
+  border: 1px solid rgba(0, 245, 212, 0.25);
+  padding: 16px 20px;
+  border-radius: 50px;
+  max-width: 950px;
+  margin: 0 auto;
+  align-items: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+.b-col {
+  text-align: left;
+}
+.b-col label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--aurora-green);
+  margin-bottom: 4px;
+}
+.b-col select {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 0.9rem;
+  outline: none;
+  width: 100%;
+}
+.b-col select option {
+  background: #0d122b;
+  color: #fff;
+}
+
+/* Expeditions Section */
+.section {
+  padding: 90px 0;
+}
+.section.bg-nebula {
+  background: linear-gradient(180deg, #060814 0%, #0d122b 50%, #060814 100%);
+}
+.text-center { text-align: center; }
+.aurora-tag {
+  color: var(--aurora-green);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  display: block;
+}
+.section-heading h2 {
+  font-family: var(--font-heading);
+  font-size: 2.6rem;
+  margin-bottom: 40px;
+}
+
+.expeditions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.exp-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+.exp-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--aurora-green);
+  box-shadow: 0 15px 40px rgba(0, 245, 212, 0.15);
+}
+.exp-thumb {
+  height: 220px;
+  position: relative;
+}
+.exp-thumb.aurora-1 {
+  background: radial-gradient(circle at 50% 20%, #00f5d4 0%, #082d27 60%, #05101a 100%);
+}
+.exp-thumb.aurora-2 {
+  background: radial-gradient(circle at 70% 30%, #7928ca 0%, #200f38 60%, #060814 100%);
+}
+.exp-thumb.aurora-3 {
+  background: radial-gradient(circle at 40% 60%, #00bbf9 0%, #062b3d 60%, #060814 100%);
+}
+.night-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(6, 8, 20, 0.75);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  color: var(--aurora-green);
+}
+.exp-details {
+  padding: 24px;
+}
+.exp-loc {
+  font-size: 0.8rem;
+  color: var(--aurora-cyan);
+  margin-bottom: 8px;
+}
+.exp-details h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+.exp-details p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+.exp-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.price small {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+.price strong {
+  font-size: 1.4rem;
+  color: var(--aurora-green);
+}
+
+/* Planner */
+.planner-box {
+  background: rgba(13, 18, 43, 0.9);
+  border: 1px solid rgba(0, 245, 212, 0.25);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+.planner-head {
+  margin-bottom: 36px;
+}
+.planner-head h2 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+.planner-head p {
+  color: var(--text-muted);
+}
+.planner-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+}
+.field-item {
+  margin-bottom: 24px;
+}
+.field-item label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #e2e8f0;
+}
+.nights-selector {
+  display: flex;
+  gap: 12px;
+}
+.btn-night-select {
+  flex: 1;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+}
+.btn-night-select.active {
+  background: var(--aurora-green);
+  color: #060814;
+  border-color: var(--aurora-green);
+}
+.plan-select {
+  width: 100%;
+  padding: 12px 14px;
+  background: #080c1e;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+.check-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.check-options label {
+  font-size: 0.85rem;
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.summary-card {
+  background: #060814;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 28px;
+}
+.summary-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+.sum-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.sum-row strong {
+  color: #fff;
+}
+.sum-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 18px 0;
+}
+.total-price-box {
+  margin-bottom: 24px;
+}
+.total-price-box small {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+.total-price-box h2 {
+  font-size: 2.4rem;
+  color: var(--aurora-green);
+}
+
+/* Footer */
+.night-footer {
+  background: #03040a;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 60px 0 30px;
+  font-size: 0.9rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+}
+.f-col p {
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+.f-col h4 {
+  color: #fff;
+  margin-bottom: 16px;
+}
+.f-col a {
+  display: block;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: var(--transition);
+}
+.f-col a:hover {
+  color: var(--aurora-green);
+}
+
+.toast-aurora {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: linear-gradient(135deg, #00f5d4, #00bbf9);
+  color: #060814;
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(0, 245, 212, 0.5);
+  opacity: 0;
+  transform: translateY(40px);
+  transition: var(--transition);
+  z-index: 2000;
+}
+.toast-aurora.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 992px) {
+  .expeditions-grid { grid-template-columns: repeat(2, 1fr); }
+  .planner-content { grid-template-columns: 1fr; }
+  .booking-quick-bar { grid-template-columns: 1fr; border-radius: 20px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hero-glow-title { font-size: 2.6rem; }
+  .expeditions-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+}
